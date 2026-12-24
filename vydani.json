@@ -1,14 +1,14 @@
 {
   "dite": {
-    "verze_kod": 25,
-    "verze": "0.2.25",
-    "url": "https://raw.githubusercontent.com/Okozcz/dohled-aktualizace/main/apk/dohled-dite-0.2.25.apk",
-    "sha256": "46795043f801ab9bd54944774deb6b0ef6f098da605d0c67a664c9e207509d0a"
+    "verze_kod": 26,
+    "verze": "0.2.26",
+    "url": "https://raw.githubusercontent.com/Okozcz/dohled-aktualizace/main/apk/dohled-dite-0.2.26.apk",
+    "sha256": "3bea8cdad9fef40b4c5efa5f16eaec7efdb54e8058cc2ed77ef6f792e9f536a3"
   },
   "rodic": {
-    "verze_kod": 25,
-    "verze": "0.1.25",
-    "url": "https://raw.githubusercontent.com/Okozcz/dohled-aktualizace/main/apk/dohled-rodic-0.1.25.apk",
-    "sha256": "70177afb00d59e936ddc84ffcc85c40b9df0d83e71980dae7e010c98cda22412"
+    "verze_kod": 26,
+    "verze": "0.1.26",
+    "url": "https://raw.githubusercontent.com/Okozcz/dohled-aktualizace/main/apk/dohled-rodic-0.1.26.apk",
+    "sha256": "68fc8135ce28a9975c50845ffaa16cdce93b936e81dc74f3cc3d6a1c69be35c7"
   }
 }
